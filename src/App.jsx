@@ -5,7 +5,7 @@ import Hero from './components/Hero';
 import AssessmentForm from './components/AssessmentForm';
 import Dashboard from './components/Dashboard';
 import Methodology from './components/Methodology';
-import FairnessReport from './components/FairnessReport';
+import Fairness from './components/FairnessReport';
 
 function App() {
   const [currentView, setCurrentView] = useState('assessment');
@@ -98,7 +98,7 @@ function App() {
         )}
         
         {currentView === 'methodology' && <Methodology />}
-        {currentView === 'fairness' && <FairnessReport />}
+        {currentView === 'fairness' && <Fairness />}
       </main>
       
       <footer style={{ textAlign: 'center', padding: '2rem', color: 'var(--color-text-tertiary)', fontSize: '0.875rem' }}>
